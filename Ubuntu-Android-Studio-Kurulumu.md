@@ -1,4 +1,8 @@
 # Ubuntu Android Studio Kurulumu
+Buradaki linkten <a href="https://developer.android.com/studio/index.html"> Android Studio </a> indirin: 
+<a href="https://developer.android.com/studio/index.html"> https://developer.android.com/studio/index.html </a>
+
+***
 
 ## 1. Android Studio Kurulumu
 ```ubuntu
@@ -33,6 +37,9 @@ Gerekli chmod veriyoruz.
 [sudo] password for USERNAME:
 ```
  sonra şifremizi girip Android Studio'yu kuruyoruz.
+
+***
+
 
 ## SDK Kurma
 
